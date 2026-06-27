@@ -1,0 +1,10 @@
+source: simulator
+sqlite_path: data/altherma.sqlite3
+poll_interval_seconds: 5
+raw_log_path: data/raw_frames.log
+serial_port: /dev/ttyUSB0
+serial_baudrate: 9600
+lan_adapter_url: http://192.168.1.50
+bind_host: 127.0.0.1
+bind_port: 8000
+enable_control_commands: false
