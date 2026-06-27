@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Altherma Local Monitor</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header><h1>Daikin Altherma Local Monitor</h1><p>Read-only diagnostics dashboard</p></header>
+  <main>
+    <section class="card"><h2>Status</h2><pre id="status">Loading…</pre></section>
+    <section class="card"><h2>Current sensor values</h2><div id="sensors" class="grid"></div></section>
+    <section class="card"><h2>History</h2><label>Sensor <select id="sensorSelect"></select></label><canvas id="chart" width="900" height="260"></canvas><p><a id="csv" href="/api/export.csv">Download CSV</a></p></section>
+  </main>
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+services:
+  altherma-monitor:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      ALTHERMA_SOURCE: simulator
+      ALTHERMA_BIND_HOST: 0.0.0.0
+      ALTHERMA_SQLITE_PATH: /data/altherma.sqlite3
+      ALTHERMA_RAW_LOG_PATH: /data/raw_frames.log
+    volumes:
+      - ./data:/data
+    # For USB serial hardware on Linux, uncomment and set the correct device:
+    # devices:
+    #   - /dev/ttyUSB0:/dev/ttyUSB0
